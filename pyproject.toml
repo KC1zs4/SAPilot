@@ -1,0 +1,19 @@
+[project]
+name = "sapilot"
+version = "0.1.0"
+description = "Simplified LLM + CodeQL SAST analysis CLI tool"
+requires-python = ">=3.12"
+authors = []
+dependencies = [
+    "openai-agents>=0.17.0",
+]
+
+[project.scripts]
+sapilot = "sapilot.analyzer:main"
+
+[build-system]
+requires = ["setuptools>=75.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["sapilot*"]

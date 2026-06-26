@@ -1,0 +1,12 @@
+# SAPilot LLM Configuration
+# Copy this file to .sapilot/config.toml and fill in your API key.
+# Protect the file with: chmod 600 .sapilot/config.toml
+
+[llm]
+provider = "deepseek"
+model = "deepseek-v4-flash"
+api_key = "sk-your-api-key-here"
+base_url = "https://api.deepseek.com"
+# Thinking mode (https://api-docs.deepseek.com/guides/thinking_mode)
+thinking_enabled = true
+thinking_strength = "max"

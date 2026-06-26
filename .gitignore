@@ -1,0 +1,34 @@
+# Ignore everything by default.
+*
+
+# Keep this ignore policy versioned.
+!.gitignore
+
+# Root project metadata/docs that are safe to commit.
+!README.md
+!pyproject.toml
+!.mise.toml
+
+# Source, tests, and public docs.
+!docs/
+!docs/**
+!sapilot/
+!sapilot/**
+!tests/
+!tests/**
+!sandbox/
+!sandbox/**
+!.sapilot/
+!.sapilot/config.toml.example
+
+# Generated files inside allowed directories.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+*:Zone.Identifier
+
+# publish version
+!projects/
+!projects/zip/
+!projects/zip/cwe-test-app.zip
